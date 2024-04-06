@@ -1,0 +1,85 @@
+# File path exclusions
+These exclusion only apply to Fuzzier and FuzzyMover. 
+FuzzyVCS (version control search) only checks if the files are tracked.
+
+You exclude files and file paths by adding them to the exclusion list.
+No empty strings or comments are supported.
+
+All files in the project begin with `/` at the start of the file path.
+
+## Options for exclusions are as follows:
+- Ends with
+    - e.g. `*.log`
+    - excludes all files that end with `.log`
+- Starts with
+    - e.g. `/build*`
+    - excludes all files from the project root that start with `build`
+    - excludes all files under folders that start with `build`
+    - to exclude only folders do append `/` at the end. e.g. `/build/*`
+- Contains
+    - e.g. `ee`
+    - excludes all files and folders that have the string `ee` in them
+
+# Debounce period
+Controls how long it takes to start the search process after the search field is modified.
+
+This can be used to reduce processing time and avoid the file list updating too frequently.
+
+# File rendering options
+Affects how the file list is shown on the search popup.
+
+## Filename type
+### File path only
+Shows the full file path from project root.
+
+e.g. `/src/main/file.kt`
+
+### Filename only
+Shows only the filename.
+
+e.g. `file.kt`
+
+### Filename with (path)
+Shows the filename, three spaces and the file path in parenthesis.
+
+e.g. `file.kt   (/src/main/file.kt)`
+
+## File list font size
+Controls the font size used on the search popup.
+
+## File list vertical spacing
+Controls how much vertical space each row has on the search popup.
+
+# Match options
+## Match characters multiple times
+Counts occurrences of each unique character present in the search string.
+
+e.g. search string "file" has 5 occurrences in "/dir/file"
+
+This option can affect performance more than the others, as it requires full passes over the file paths.
+
+## Single char
+Set the multiplier for each individual character that was matched with "Match characters multiple times".
+
+The final result is divided by 10 to avoid using floats and still get more precise control.
+
+## Partial path match
+Tells how much static score does a partial path match add. 
+This can be used to prioritize filename matches or pointing to the correct package/directory with a space.
+
+### Examples
+- "file" matches "/dir/file"
+- "dir" matches "/dir/file"
+- "ext" matches "/dir/file.ext"
+
+## Streak modifier
+Note! The actual streak might not be the longest possible streak.
+
+When checking that each character from the search string is present and ordered in the file path the longest streak is used to score the entry.
+
+This is used to set the multiplier for the longest streak.
+
+## Filename modifier
+Search string is checked against each filename and the longest streak is used to score the entry.
+
+This is used to set the multiplier for the filename streak. Thus enabling pushing only filename matches upper in the list.
