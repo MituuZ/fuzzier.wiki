@@ -1,3 +1,5 @@
+![image](https://github.com/MituuZ/fuzzier/assets/55958056/34af2647-e992-41de-98f0-0a978eed7c02)
+
 # File path exclusions
 These exclusion only apply to Fuzzier and FuzzyMover. 
 FuzzyVCS (version control search) only checks if the files are tracked.
@@ -56,6 +58,11 @@ Controls the font size used on the search popup.
 Controls how much vertical space each row has on the search popup.
 
 # Match options
+You can test the match options with live updating with the test bench (does not update in place). 
+It shows each individual score for each file and you can tweak it as you like.
+
+![image](https://github.com/MituuZ/fuzzier/assets/55958056/e75d103c-a5dc-41ea-b692-9dcf97bdea77)
+
 ## Match characters multiple times
 Counts occurrences of each unique character present in the search string.
 
