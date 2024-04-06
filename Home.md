@@ -11,6 +11,12 @@ The sorting is handled by scoring each file path based on the [match options](ht
 
 Supports spaces in the search string, splitting the string and searching for both parts separately. 
 e.g. parts do not need to be in the correct order, as long as both succeed on their own. 
-This is useful for example when searching for a file with a non unique name.
+This is useful for example when searching for a file with a non-unique name.
 
+# Some tips
+## Find a file with non-unique name
 e.g. `build module` can be used to find the correct gradle build file for a certain module.
+
+## Handle vim splitting nicely
+By setting Fuzzier to open files in a new tab and the editor to have a tab limit of 1 you can emulate a more authentic vim feeling.
+Though this requires that your workflow does not use tabs.
