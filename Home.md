@@ -2,7 +2,8 @@ Welcome to the fuzzier wiki!
 
 Fuzzier is a simple plugin to allow "fuzzy" file search with the UI inspired by [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim).
 
-![image](https://github.com/MituuZ/fuzzier/assets/55958056/bb487b82-4e87-4c04-a12e-f056a1f1b964)
+![image](https://github.com/MituuZ/fuzzier/assets/55958056/bb487b82-4e87-4c04-a12e-f056a1f1b964 "Example of the popup")
+[Theme - Rose Pine (Moon)](https://plugins.jetbrains.com/plugin/18141-ros-pine)
 
 If you are interested in plugin development you can check out my write-up about creating Fuzzier in [here](https://mituuz.com/content/fuzzier_development.html).
 
@@ -14,6 +15,20 @@ The sorting is handled by scoring each file path based on the [match options](ht
 Supports spaces in the search string, splitting the string and searching for both parts separately. 
 e.g. parts do not need to be in the correct order, as long as both succeed on their own. 
 This is useful for example when searching for a file with a non-unique name.
+
+# Shortcuts
+## Editor
+
+Settings > Keymap > Plugins > Fuzzier
+![image](https://github.com/MituuZ/fuzzier/assets/55958056/b9e9f0cc-c357-40c0-a4cb-370862d27659 "Settings showing Fuzzier shortcut location")
+
+## Ideavim
+You can add actions to `.ideavim` file like this:
+```
+map <Leader>pf <action>(com.mituuz.fuzzier.Fuzzier)
+map <Leader>gf <action>(com.mituuz.fuzzier.FuzzierVCS)
+map <Leader>mf <action>(com.mituuz.fuzzier.FuzzyMover)
+```
 
 # Some tips
 ## Find a file with non-unique name
