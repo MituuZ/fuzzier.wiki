@@ -20,6 +20,11 @@ All files in the project begin with `/` at the start of the file path.
     - e.g. `ee`
     - excludes all files and folders that have the string `ee` in them
 
+# Open files in a new tab
+When selecting a file open the file in a new tab.
+
+Default functionality closes the current file first and then opens the selected file in a new tab.
+
 # Debounce period
 Controls how long it takes to start the search process after the search field is modified.
 
