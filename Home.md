@@ -18,5 +18,5 @@ This is useful for example when searching for a file with a non-unique name.
 e.g. `build module` can be used to find the correct gradle build file for a certain module.
 
 ## Handle vim splitting nicely
-By setting Fuzzier to open files in a new tab and the editor to have a tab limit of 1 you can emulate a more authentic vim feeling.
+By setting Fuzzier to [open files in a new tab](https://github.com/MituuZ/fuzzier/wiki/Settings#open-files-in-a-new-tab) and the editor to have a tab limit of 1 you can emulate a more authentic vim feeling.
 Though this requires that your workflow does not use tabs.
