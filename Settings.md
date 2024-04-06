@@ -1,4 +1,4 @@
-![image](https://github.com/MituuZ/fuzzier/assets/55958056/34af2647-e992-41de-98f0-0a978eed7c02)
+![image](https://github.com/MituuZ/fuzzier/assets/55958056/34af2647-e992-41de-98f0-0a978eed7c02 "Fuzzier Settings in the editor")
 
 # File path exclusions
 These exclusion only apply to Fuzzier and FuzzyMover. 
@@ -61,7 +61,7 @@ Controls how much vertical space each row has on the search popup.
 You can test the match options with live updating with the test bench (does not update in place). 
 It shows each individual score for each file and you can tweak it as you like.
 
-![image](https://github.com/MituuZ/fuzzier/assets/55958056/e75d103c-a5dc-41ea-b692-9dcf97bdea77)
+![image](https://github.com/MituuZ/fuzzier/assets/55958056/e75d103c-a5dc-41ea-b692-9dcf97bdea77 "Test bench showing the preview")
 
 ## Match characters multiple times
 Counts occurrences of each unique character present in the search string.
