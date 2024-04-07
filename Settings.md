@@ -1,4 +1,4 @@
-![image](https://github.com/MituuZ/fuzzier/assets/55958056/34af2647-e992-41de-98f0-0a978eed7c02 "Fuzzier Settings in the editor")
+![image](https://github.com/MituuZ/fuzzier/assets/55958056/db1464db-2b91-48cc-a6be-320946712b5f "Fuzzier Settings in the editor")
 
 # File path exclusions
 These exclusion only apply to Fuzzier and FuzzyMover. 
@@ -50,6 +50,18 @@ e.g. `file.kt`
 Shows the filename, three spaces and the file path in parenthesis.
 
 e.g. `file.kt   (/src/main/file.kt)`
+
+### Filename with (path) styled
+Shows the filename, two spaces and the file path styled with html. Filename is bold and file path is italic.
+
+e.g. `<strong>main</strong>  <i>(src/main/file.kt)</i>`
+
+This is much more performance intensive, so it should no be used with a too high file list limit.
+
+## File list limit
+Controls how many files are shown simultaneously in the search popup.
+
+Nobody needs to have a list of 10k files at once. (I think)
 
 ## File list font size
 Controls the font size used on the search popup.
