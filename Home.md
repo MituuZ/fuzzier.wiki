@@ -1,17 +1,17 @@
 Welcome to the fuzzier wiki!
 
-Fuzzier is a simple plugin to allow "fuzzy" file search with the UI inspired by [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim).
+Fuzzier is a simple plugin to allow "fuzzy" file search with the UI inspired by [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim "Link to telescope's GitHub repository").
 
 ![image](https://github.com/MituuZ/fuzzier/assets/55958056/bb487b82-4e87-4c04-a12e-f056a1f1b964 "The popup UI consist of three parts. A file list on the top left, search field on the bottom left and the preview pane on the right")
-[Theme - Rose Pine (Moon)](https://plugins.jetbrains.com/plugin/18141-ros-pine)
+[Theme - Rose Pine (Moon)](https://plugins.jetbrains.com/plugin/18141-ros-pine "Link to JetBrains marketplace Rose Pine")
 
-If you are interested in plugin development you can check out my write-up about creating Fuzzier in [here](https://mituuz.com/content/fuzzier_development.html).
-Or, if you're interested in the 0.20.0 changes (refactoring score calculation and implementing the file limit) you can check out [this one](https://mituuz.com/content/fuzzier-refactor.html).
+If you are interested in plugin development you can check out my write-up about creating Fuzzier in [here](https://mituuz.com/content/fuzzier_development.html "Link to an article about creating the initial version of Fuzzier").
+Or, if you're interested in the 0.20.0 changes (refactoring score calculation and implementing the file limit) you can check out [this one](https://mituuz.com/content/fuzzier-refactor.html "Link to an article about refactoring the score calclulation").
 
 Does **not** support true fuzzy finding. All search characters must be present and in correct order in the file path, 
 but do not need to be sequential.
 
-The sorting is handled by scoring each file path based on the [match options](https://github.com/MituuZ/fuzzier/wiki/Settings#match-options).
+The sorting is handled by scoring each file path based on the [match options](https://github.com/MituuZ/fuzzier/wiki/Settings#match-options "Link to settings wiki page").
 
 Supports spaces in the search string, splitting the string and searching for both parts separately. 
 e.g. parts do not need to be in the correct order, as long as both succeed on their own. 
@@ -36,5 +36,5 @@ map <Leader>mf <action>(com.mituuz.fuzzier.FuzzyMover)
 `build module` can be used to find the correct gradle build file for a certain module.
 
 ## Handle vim splitting nicely
-By setting Fuzzier to [open files in a new tab](https://github.com/MituuZ/fuzzier/wiki/Settings#open-files-in-a-new-tab) and the editor to have a tab limit of 1 you can emulate a more authentic vim feeling.
+By setting Fuzzier to [open files in a new tab](https://github.com/MituuZ/fuzzier/wiki/Settings#open-files-in-a-new-tab "Link to settings wiki page") and the editor to have a tab limit of 1 you can emulate a more authentic vim feeling.
 Though this requires that your workflow does not use tabs.
