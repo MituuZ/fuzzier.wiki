@@ -39,24 +39,25 @@ Affects how the file list is shown on the search popup.
 ### File path only
 Shows the full file path from project root.
 
-e.g. `/src/main/file.kt`
+> /src/main/file.kt
 
 ### Filename only
 Shows only the filename.
 
-e.g. `file.kt`
+> file.kt
 
 ### Filename with (path)
 Shows the filename, three spaces and the file path in parenthesis.
 
-e.g. `file.kt   (/src/main/file.kt)`
+> file.kt   (/src/main/file.kt)
 
 ### Filename with (path) styled
-Shows the filename, two spaces and the file path styled with html. Filename is bold and file path is italic.
+Shows the filename, two spaces and the file path styled with html. Filename is bold and file path is italic. 
+This makes distinguishing the filename from the path much easier.
 
-e.g. `<strong>main</strong>  <i>(src/main/file.kt)</i>`
+> <strong>file.kt</strong>  <i>(src/main/file.kt)</i>
 
-This is much more performance intensive, so it should no be used with a too high file list limit.
+Note! This is much more performance intensive than the other options, so it should no be used with a too high file list limit.
 
 ## File list limit
 Controls how many files are shown simultaneously in the search popup.
