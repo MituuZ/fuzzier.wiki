@@ -76,6 +76,9 @@ It shows each individual score for each file and you can tweak it as you like.
 
 ![image](https://github.com/MituuZ/fuzzier/assets/55958056/e75d103c-a5dc-41ea-b692-9dcf97bdea77 "Test bench showing the preview")
 
+## Tolerance
+Used to make the file search a bit more flexible. Tells how many wrong characters can be present before deciding that a file path cannot match the search string.
+
 ## Match characters multiple times
 Counts occurrences of each unique character present in the search string.
 
