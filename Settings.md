@@ -1,4 +1,4 @@
-![image](https://github.com/MituuZ/fuzzier/assets/55958056/693d991c-9c60-49a8-81ca-5f9bb0f202a1 "Fuzzier Settings in the editor")
+![image](https://github.com/MituuZ/fuzzier/assets/55958056/9a37c559-7dc3-4a8d-b49d-2b31808c576a "Fuzzier Settings in the editor")
 
 # File path exclusions
 These exclusion only apply to Fuzzier and FuzzyMover. 
@@ -26,6 +26,15 @@ All files in the project begin with `/` at the start of the file path.
 When selecting a file open the file in a new tab.
 
 Default functionality closes the current file first and then opens the selected file in a new tab.
+
+# Show recent files on start
+You can choose to pre-populate the file list with recent files when opening a search popup. The results are sorted with the latest file on top and the amount is limited by [File List Limit](#file-list-limit)
+
+## Recent project files
+Shows only recently open files that are included in the current project.
+
+## None
+Show an empty list when opening the popup.
 
 # Prioritize shorted dir paths
 When using FuzzyMover prioritize shorter file paths.
