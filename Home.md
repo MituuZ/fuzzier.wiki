@@ -8,9 +8,6 @@ Fuzzier is a simple plugin to allow "fuzzy" file search with the UI inspired by 
 If you are interested in plugin development you can check out my write-up about creating Fuzzier in [here](https://mituuz.com/content/fuzzier_development.html "Link to an article about creating the initial version of Fuzzier").
 Or, if you're interested in the 0.20.0 changes (refactoring score calculation and implementing the file limit) you can check out [this one](https://mituuz.com/content/fuzzier-refactor.html "Link to an article about refactoring the score calclulation").
 
-Does **not** support true fuzzy finding. All search characters must be present and in correct order in the file path, 
-but do not need to be sequential.
-
 The sorting is handled by scoring each file path based on the [match options](https://github.com/MituuZ/fuzzier/wiki/Settings#match-options "Link to settings wiki page").
 
 Supports spaces in the search string, splitting the string and searching for both parts separately. 
