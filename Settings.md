@@ -1,4 +1,4 @@
-![image](https://github.com/MituuZ/fuzzier/assets/55958056/db1464db-2b91-48cc-a6be-320946712b5f "Fuzzier Settings in the editor")
+![image](https://github.com/MituuZ/fuzzier/assets/55958056/693d991c-9c60-49a8-81ca-5f9bb0f202a1 "Fuzzier Settings in the editor")
 
 # File path exclusions
 These exclusion only apply to Fuzzier and FuzzyMover. 
@@ -26,6 +26,11 @@ All files in the project begin with `/` at the start of the file path.
 When selecting a file open the file in a new tab.
 
 Default functionality closes the current file first and then opens the selected file in a new tab.
+
+# Prioritize shorted dir paths
+When using FuzzyMover prioritize shorter file paths.
+
+Modifies the fuzzy scores based on the length of the file path.
 
 # Debounce period
 Controls how long it takes to start the search process after the search field is modified.
