@@ -81,6 +81,9 @@ Nobody needs to have a list of 10k files at once. (I think)
 ## File list font size
 Controls the font size used on the search popup.
 
+## Preview font size
+Controls the font size used on the preview of the search popup. If set to zero, uses the default font size of the editor.
+
 ## File list vertical spacing
 Controls how much vertical space each row has on the search popup.
 
