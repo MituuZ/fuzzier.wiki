@@ -1,4 +1,4 @@
-![image](https://github.com/MituuZ/fuzzier/assets/55958056/9a37c559-7dc3-4a8d-b49d-2b31808c576a "Fuzzier Settings in the editor")
+![image](https://github.com/MituuZ/fuzzier/assets/55958056/f8f04714-6750-4114-8c1b-71bca58363ef "Fuzzier Settings in the editor")
 
 # File path exclusions
 These exclusion only apply to Fuzzier and FuzzyMover. 
