@@ -29,8 +29,11 @@ map <Leader>mf <action>(com.mituuz.fuzzier.FuzzyMover)
 ```
 
 # Some tips
+## Feel over looks
+To have the most fluid experience it is recommended to NOT use the styled filename type and use a low debounce period (10 feels pretty good for me).
+
 ## Find a file with non-unique name
-`build module` can be used to find the correct gradle build file for a certain module.
+`build module` can be used to find the correct Gradle build file for a certain module.
 
 ## Handle vim splitting nicely
 By setting Fuzzier to [open files in a new tab](https://github.com/MituuZ/fuzzier/wiki/Settings#open-files-in-a-new-tab "Link to settings wiki page") and the editor to have a tab limit of 1 you can emulate a more authentic vim feeling.
