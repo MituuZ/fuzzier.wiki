@@ -30,7 +30,7 @@ map <Leader>mf <action>(com.mituuz.fuzzier.FuzzyMover)
 
 # Some tips
 ## Feel over looks
-To have the most fluid experience it is recommended to NOT use the styled filename type and use a low debounce period (10 feels pretty good for me).
+To have the most fluid experience it is recommended to NOT highlight filenames in file list and use a low debounce period.
 
 ## Find a file with non-unique name
 `build module` can be used to find the correct Gradle build file for a certain module.
