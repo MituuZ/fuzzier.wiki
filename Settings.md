@@ -1,6 +1,8 @@
-![image](https://github.com/MituuZ/fuzzier/assets/55958056/f8f04714-6750-4114-8c1b-71bca58363ef "Fuzzier Settings in the editor")
+![image](https://github.com/user-attachments/assets/25555f7f-a70c-401b-a957-2016166b479d "Fuzzier Settings in the editor")
 
-# File path exclusions
+# General settings
+
+## File path exclusions
 These exclusion only apply to Fuzzier and FuzzyMover. 
 FuzzyVCS (version control search) only checks if the files are tracked.
 
@@ -9,7 +11,7 @@ No empty strings or comments are supported.
 
 All files in the project begin with `/` at the start of the file path.
 
-## Options for exclusions are as follows:
+### Options for exclusions are as follows:
 - Ends with
     - e.g. `*.log`
     - excludes all files that end with `.log`
@@ -22,31 +24,36 @@ All files in the project begin with `/` at the start of the file path.
     - e.g. `ee`
     - excludes all files and folders that have the string `ee` in them
 
-# Open files in a new tab
+## Open files in a new tab
 When selecting a file open the file in a new tab.
 
 Default functionality closes the current file first and then opens the selected file in a new tab.
 
-# Show recent files on start
+## Show recent files on start
 You can choose to pre-populate the file list with recent files when opening a search popup. The results are sorted with the latest file on top and the amount is limited by [File List Limit](#file-list-limit)
 
-## Recent project files
+### Recent project files
 Shows only recently open files that are included in the current project.
 
-## None
+### None
 Show an empty list when opening the popup.
 
-# Prioritize shorted dir paths
+## Prioritize shorted dir paths
 When using FuzzyMover prioritize shorter file paths.
 
 Modifies the fuzzy scores based on the length of the file path.
 
-# Debounce period
+## Debounce period
 Controls how long it takes to start the search process after the search field is modified.
 
 This can be used to reduce processing time and avoid the file list updating too frequently.
 
-# File rendering options
+## File list limit
+Controls how many files are shown simultaneously in the search popup.
+
+Nobody needs to have a list of 10k files at once. (I think)
+
+# Popup styling
 Affects how the file list is shown on the search popup.
 
 ## Filename type
@@ -73,10 +80,8 @@ This makes distinguishing the filename from the path much easier.
 
 Note! This is much more performance intensive than the other options, so it should not be used with a too large file list limit.
 
-## File list limit
-Controls how many files are shown simultaneously in the search popup.
-
-Nobody needs to have a list of 10k files at once. (I think)
+## Highlight filename in file list
+When using Filename with (path) styled, you can optionally choose to highlight the matched part on the search popup. This does come with a performance cost.
 
 ## File list font size
 Controls the font size used on the search popup.
@@ -87,7 +92,7 @@ Controls the font size used on the preview of the search popup. If set to zero, 
 ## File list vertical spacing
 Controls how much vertical space each row has on the search popup.
 
-# Match options
+# Match settings
 You can test the match options with live updating with the test bench (does not update in place). 
 It shows each individual score for each file and you can tweak it as you like.
 
