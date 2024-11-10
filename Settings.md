@@ -71,7 +71,7 @@ This makes distinguishing the filename from the path much easier.
 
 > <strong>file.kt</strong>  <i>(src/main/file.kt)</i>
 
-Note! This is much more performance intensive than the other options, so it should no be used with a too high file list limit.
+Note! This is much more performance intensive than the other options, so it should not be used with a too large file list limit.
 
 ## File list limit
 Controls how many files are shown simultaneously in the search popup.
