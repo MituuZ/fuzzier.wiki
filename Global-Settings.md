@@ -56,10 +56,10 @@ This makes distinguishing the filename from the path much easier.
 
 > <strong>file.kt</strong>  <i>(src/main/file.kt)</i>
 
-Note! This is much more performance intensive than the other options, so it should not be used with a too large file list limit.
-
 ## Highlight filename in file list
-When using Filename with (path) styled, you can optionally choose to highlight the matched part on the search popup. This does come with a performance cost.
+When using Filename with (path) styled, you can optionally choose to highlight the matched part on the search popup. 
+
+**Note!** This does come with a performance cost.
 
 ## File list font size
 Controls the font size used on the search popup.
