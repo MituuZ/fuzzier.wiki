@@ -1,6 +1,7 @@
 # Match settings
 Is part of [[Global Settings]].
 
+## Test bench
 You can test the match options with live updating with the test bench (does not update in place). 
 It shows each individual score for each file and you can tweak it as you like.
 
