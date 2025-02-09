@@ -1,5 +1,7 @@
 ![image](https://github.com/user-attachments/assets/80d3ab28-121d-421f-8433-80269dcca473 "Fuzzier Global Settings in the editor")
 
+[[Popup Styling|Global Settings - Popup Styling]]
+
 # General settings
 
 ## Open files in a new tab
@@ -30,45 +32,6 @@ This can be used to reduce processing time and avoid the file list updating too 
 Controls how many files are shown simultaneously in the search popup.
 
 Nobody needs to have a list of 10k files at once. (I think)
-
-# Popup styling
-Affects how the file list is shown on the search popup.
-
-## Filename type
-### File path only
-Shows the full file path from project root.
-
-> /src/main/file.kt
-
-### Filename only
-Shows only the filename.
-
-> file.kt
-
-### Filename with (path)
-Shows the filename, three spaces and the file path in parenthesis.
-
-> file.kt   (/src/main/file.kt)
-
-### Filename with (path) styled
-Shows the filename, two spaces and the file path styled with html. Filename is bold and file path is italic. 
-This makes distinguishing the filename from the path much easier.
-
-> <strong>file.kt</strong>  <i>(src/main/file.kt)</i>
-
-## Highlight filename in file list
-When using Filename with (path) styled, you can optionally choose to highlight the matched part on the search popup. 
-
-**Note!** This does come with a performance cost.
-
-## File list font size
-Controls the font size used on the search popup.
-
-## Preview font size
-Controls the font size used on the preview of the search popup. If set to zero, uses the default font size of the editor.
-
-## File list vertical spacing
-Controls how much vertical space each row has on the search popup.
 
 # Match settings
 You can test the match options with live updating with the test bench (does not update in place). 
