@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/25555f7f-a70c-401b-a957-2016166b479d "Fuzzier Settings in the editor")
+![image](https://github.com/user-attachments/assets/80d3ab28-121d-421f-8433-80269dcca473 "Fuzzier Global Settings in the editor")
 
 # General settings
 
