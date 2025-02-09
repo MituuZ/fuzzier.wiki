@@ -1,3 +1,6 @@
+![image](https://github.com/user-attachments/assets/c669c60d-bd2e-459b-b365-7214209fb2db "Fuzzier Project Settings in the editor")
+
+
 # Project specific settings
 The following settings can be configured on a project basis.
 
