@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/80d3ab28-121d-421f-8433-80269dcca473 "Fuzzier Global Settings in the editor")
 
-[[Popup Styling|Global Settings - Popup Styling]]
+[[Popup Styling]]
 
 # General settings
 
