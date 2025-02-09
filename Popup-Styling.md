@@ -1,5 +1,5 @@
 # Popup styling
-Is part of [[Global Settings].
+Is part of [[Global Settings]].
 
 ## Filename type
 ### File path only
