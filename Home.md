@@ -26,6 +26,8 @@ You can add actions to `.ideavim` file like this:
 map <Leader>pf <action>(com.mituuz.fuzzier.Fuzzier)
 map <Leader>gf <action>(com.mituuz.fuzzier.FuzzierVCS)
 map <Leader>mf <action>(com.mituuz.fuzzier.FuzzyMover)
+map <Leader>fg <action>(com.mituuz.fuzzier.FuzzyGrep)
+map <Leader>ff <action>(com.mituuz.fuzzier.FuzzyGrepCaseInsensitive)
 ```
 
 # Some tips
