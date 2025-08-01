@@ -2,4 +2,4 @@
 
 **Legal**: [License](https://github.com/MituuZ/fuzzier/blob/main/LICENSE) | Copyright © 2025 Mitja Leino
 
-**Contact**: [mituuuuz@hotmail.com](mailto:mituuuuz@hotmail.com)
+**Contact**: [mitja@mituuz.com](mailto:mitja@mituuz.com)
