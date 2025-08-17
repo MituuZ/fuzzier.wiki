@@ -20,7 +20,7 @@ This is useful for example when searching for a file with a non-unique name.
 Settings > Keymap > Plugins > Fuzzier
 ![image](https://github.com/MituuZ/fuzzier/assets/55958056/b9e9f0cc-c357-40c0-a4cb-370862d27659 "Settings showing Fuzzier shortcut location")
 
-## Ideavim
+## IdeaVim
 You can add actions to `.ideavim` file like this:
 ```
 map <Leader>pf <action>(com.mituuz.fuzzier.Fuzzier)
@@ -29,6 +29,8 @@ map <Leader>mf <action>(com.mituuz.fuzzier.FuzzyMover)
 map <Leader>fg <action>(com.mituuz.fuzzier.FuzzyGrep)
 map <Leader>ff <action>(com.mituuz.fuzzier.FuzzyGrepCaseInsensitive)
 ```
+
+If you're interested, my I've explained how I use [IdeaVim here](https://mituuz.com/content/intellij-ideavim.html "Article about using and configuring IdeaVim")
 
 # Some tips
 ## Feel over looks
