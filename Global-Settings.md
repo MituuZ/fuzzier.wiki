@@ -33,3 +33,11 @@ This can be used to reduce processing time and avoid the file list updating too 
 Controls how many files are shown simultaneously in the search popup.
 
 Nobody needs to have a list of 10k files at once. (I think)
+
+## Fuzzy Grep: Preview entire file
+
+Toggles whether Fuzzy Grep preview loads the entire file or only a slice around the match.
+
+Full file preview supports full editor syntax highlighting.
+
+Tested with a 30k line file, where the difference was around 40 ms for me, so probably only necessary for large files.
