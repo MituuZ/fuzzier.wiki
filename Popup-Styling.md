@@ -28,11 +28,19 @@ When using Filename with (path) styled, you can optionally choose to highlight t
 
 **Note!** This does come with a performance cost.
 
-## File list font size
-Controls the font size used on the search popup.
+## Search bar location
+
+Switch search bar location on the popup.
+
+## Default dimensions
+
+To support Wayland better, allow the user to manually define the popup dimensions.
 
 ## Preview font size
 Controls the font size used on the preview of the search popup. If set to zero, uses the default font size of the editor.
+
+## File list font size
+Controls the font size used on the search popup.
 
 ## File list vertical spacing
 Controls how much vertical space each row has on the search popup.
