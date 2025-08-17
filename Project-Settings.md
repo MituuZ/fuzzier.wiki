@@ -32,3 +32,20 @@ A list (set) of characters that shouldn't be evaluated when searching for files.
 Everything is considered as lowecase.
 
 e.g. "%" would transform a search string like `%%%kot%%lin` to `kotlin`.
+
+## Show project modules
+
+To help user's verify that the project modules are mapped correctly they can display the modules manually.
+
+You can see an example of this issue in [#111](https://github.com/MituuZ/fuzzier/issues/111 "Link to Fuzzier issue #111").
+
+For example a normal Gradle project has multiple modules.
+
+e.g. `4 modules in '/home/user/IdeaProjects/Fuzzier'`
+
+When we have multiple roots, we search for the shortest common path.
+
+e.g. `4 modules in '/home/user/IdeaProjects'`
+
+The module path is used as the base path when searching files.
+
