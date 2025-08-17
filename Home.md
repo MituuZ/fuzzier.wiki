@@ -34,6 +34,8 @@ map <Leader>ff <action>(com.mituuz.fuzzier.FuzzyGrepCaseInsensitive)
 ## Feel over looks
 To have the most fluid experience it is recommended to NOT highlight filenames in file list and use a low debounce period.
 
+Another option to improve responsiveness, though less powerful is to disable full file preview for Fuzzy Grep. 
+
 ## Find a file with non-unique name
 `build module` can be used to find the correct Gradle build file for a certain module.
 
