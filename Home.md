@@ -30,7 +30,7 @@ map <Leader>fg <action>(com.mituuz.fuzzier.FuzzyGrep)
 map <Leader>ff <action>(com.mituuz.fuzzier.FuzzyGrepCaseInsensitive)
 ```
 
-If you're interested, my I've explained how I use [IdeaVim here](https://mituuz.com/content/intellij-ideavim.html "Article about using and configuring IdeaVim")
+If you're interested, my I've explained how I use [IdeaVim here](https://mituuz.com/content/intellij-ideavim.html "Article about using and configuring IdeaVim").
 
 # Some tips
 ## Feel over looks
