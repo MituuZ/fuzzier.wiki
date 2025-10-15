@@ -33,6 +33,8 @@ map <Leader>ff <action>(com.mituuz.fuzzier.FuzzyGrepCaseInsensitive)
 If you're interested, my I've explained how I use [IdeaVim here](https://mituuz.com/content/intellij-ideavim.html "Article about using and configuring IdeaVim").
 
 # Some tips
+- You can use CTRL+D and CTRL+U to scroll the preview.
+
 ## Feel over looks
 To have the most fluid experience it is recommended to NOT highlight filenames in file list and use a low debounce period.
 
