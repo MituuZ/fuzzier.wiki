@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/80d3ab28-121d-421f-8433-80269dcca473 "Fuzzier Global Settings in the editor")
+<img width="1215" height="1327" alt="image" src="https://github.com/user-attachments/assets/16ef74a3-1b97-43c0-b932-587fa50d7641" />
 
 - [[Popup Styling]]
 - [[Match Settings]]
@@ -41,3 +41,30 @@ Toggles whether Fuzzy Grep preview loads the entire file or only a slice around 
 Full file preview supports full editor syntax highlighting.
 
 Tested with a 30k line file, where the difference was around 40 ms for me, so probably only necessary for large files.
+
+## Global file path exclusions
+
+Works in addition to [project specific file exclusions](https://github.com/MituuZ/fuzzier/wiki/Project-Settings#file-path-exclusions "Link to Project Settings - File path exclusions"). The exclude sets are combined at runtime.
+
+These exclusion only apply to Fuzzier and FuzzyMover. 
+FuzzyVCS (version control search) only checks if the files are tracked.
+
+You exclude files and file paths by adding them to the exclusion list.
+No empty strings or comments are supported.
+
+All files in the project begin with `/` at the start of the file path.
+
+**Note**: `/` and `*` will match all files.
+
+### Options for exclusions are as follows:
+- Ends with
+    - e.g. `*.log`
+    - excludes all files that end with `.log`
+- Starts with
+    - e.g. `/build*`
+    - excludes all files from the project root that start with `build`
+    - excludes all files under folders that start with `build`
+    - to exclude only folders do append `/` at the end. e.g. `/build/*`
+- Contains
+    - e.g. `ee`
+    - excludes all files and folders that have the string `ee` in them
