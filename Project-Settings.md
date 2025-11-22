@@ -5,6 +5,8 @@
 The following settings can be configured on a project basis.
 
 ## File path exclusions
+Works in addition to [global file exclusions](https://github.com/MituuZ/fuzzier/wiki/Global-Settings#global-file-path-exclusions "Link to Project Settings - File path exclusions"). The exclude sets are combined at runtime.
+
 These exclusion only apply to Fuzzier and FuzzyMover. 
 FuzzyVCS (version control search) only checks if the files are tracked.
 
