@@ -1,4 +1,5 @@
-<img width="1215" height="1327" alt="image" src="https://github.com/user-attachments/assets/16ef74a3-1b97-43c0-b932-587fa50d7641" />
+
+<img alt="Global settings as seen in the editor" src="https://github.com/user-attachments/assets/10ef2c74-7e9a-44c5-9c3d-81e29dd7aa1b" />
 
 - [[Popup Styling]]
 - [[Match Settings]]
