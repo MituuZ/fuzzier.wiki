@@ -40,7 +40,7 @@ To support Wayland better, allow the user to manually define the popup dimension
 Controls the font size used on the preview of the search popup. If set to zero, uses the default font size of the editor.
 
 ## File list use editor font
-Controls whether the file list uses the editor font or the default IDE font. Default to editor font.
+Controls whether the file list uses the editor font or the default IDE font. Defaults to editor font.
 
 Editor font: Settings -> Editor -> Font
 
