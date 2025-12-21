@@ -15,27 +15,41 @@ e.g. parts do not need to be in the correct order, as long as both succeed on th
 This is useful for example when searching for a file with a non-unique name.
 
 # Shortcuts
+
 ## Editor
 
 Settings > Keymap > Plugins > Fuzzier
 ![image](https://github.com/MituuZ/fuzzier/assets/55958056/b9e9f0cc-c357-40c0-a4cb-370862d27659 "Settings showing Fuzzier shortcut location")
 
 ## IdeaVim
+
 You can add actions to `.ideavim` file like this:
+
 ```
-map <Leader>pf <action>(com.mituuz.fuzzier.Fuzzier)
-map <Leader>gf <action>(com.mituuz.fuzzier.FuzzierVCS)
-map <Leader>mf <action>(com.mituuz.fuzzier.FuzzyMover)
-map <Leader>fg <action>(com.mituuz.fuzzier.FuzzyGrep)
-map <Leader>ff <action>(com.mituuz.fuzzier.FuzzyGrepCaseInsensitive)
+" File search
+nmap <Leader>sf <action>(com.mituuz.fuzzier.search.Fuzzier)
+nmap <Leader>sg <action>(com.mituuz.fuzzier.search.FuzzierVCS)
+
+" Mover
+nmap <Leader>fm <action>(com.mituuz.fuzzier.operation.FuzzyMover)
+
+" Grepping
+nmap <Leader>ss <action>(com.mituuz.fuzzier.grep.FuzzyGrepCI)
+nmap <Leader>sS <action>(com.mituuz.fuzzier.grep.FuzzyGrep)
+nmap <Leader>st <action>(com.mituuz.fuzzier.grep.FuzzyGrepOpenTabsCI)
+nmap <Leader>sT <action>(com.mituuz.fuzzier.grep.FuzzyGrepOpenTabs)
+nmap <Leader>sb <action>(com.mituuz.fuzzier.grep.FuzzyGrepCurrentBufferCI)
+nmap <Leader>sB <action>(com.mituuz.fuzzier.grep.FuzzyGrepCurrentBuffer)
 ```
 
 If you're interested, I've explained how I use [IdeaVim here](https://mituuz.com/content/intellij-ideavim.html "Article about using and configuring IdeaVim").
 
 # Some tips
+
 - You can use CTRL+D and CTRL+U to scroll the preview.
 
 ## Feel over looks
+
 To have the most fluid experience it is recommended to NOT highlight filenames in file list and use a low debounce period.
 
 Another option to improve responsiveness, though less powerful is to disable [full file preview for Fuzzy Grep](https://github.com/MituuZ/fuzzier/wiki/Global-Settings#fuzzy-grep-preview-entire-file). 
