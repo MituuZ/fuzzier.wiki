@@ -32,9 +32,19 @@ When using Filename with (path) styled, you can optionally choose to highlight t
 
 Switch search bar location on the popup.
 
-## Default dimensions
+## Popup sizing
+
+Switch between auto sized popup and the old "vanilla" implementation.
+
+### Vanilla - Default dimensions
 
 To support Wayland better, allow the user to manually define the popup dimensions.
+
+Resetting popup default to these dimensions.
+
+### Auto size - % of window
+
+How large the popup should be compared to the current editor dimensions.
 
 ## Preview font size
 Controls the font size used on the preview of the search popup. If set to zero, uses the default font size of the editor.
