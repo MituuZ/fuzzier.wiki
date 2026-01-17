@@ -56,8 +56,16 @@ To have the most fluid experience it is recommended to NOT highlight filenames i
 Another option to improve responsiveness, though less powerful is to disable [full file preview for Fuzzy Grep](https://github.com/MituuZ/fuzzier/wiki/Global-Settings#fuzzy-grep-preview-entire-file). 
 
 ## Find a file with non-unique name
+
 `build module` can be used to find the correct Gradle build file for a certain module.
 
 ## Handle vim splitting nicely
+
 By setting Fuzzier to [open files in a new tab](https://github.com/MituuZ/fuzzier/wiki/Settings#open-files-in-a-new-tab "Link to settings wiki page") and the editor to have a tab limit of 1 you can emulate a more authentic vim feeling.
 Though this requires that your workflow does not use tabs.
+
+## Mangled characters in grep result list
+
+If you have symbols that get mangled in the selection list. You can change the list to use 
+[IDE font instead](https://github.com/MituuZ/fuzzier/wiki/Popup-Styling#file-list-use-editor-font "Link to settings wiki - Use editor font")
+of the editor font.
