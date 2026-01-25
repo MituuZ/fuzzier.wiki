@@ -20,7 +20,8 @@ Grep functionality is mainly built on [ripgrep](https://github.com/BurntSushi/ri
 but there is a fallback implementation that uses the IDE to provide a similar experience. 
 
 Main functional difference at the moment is regex support which ripgrep does support, but Fuzzier doesn't.
-There is likely some speed difference too.
+There is likely some speed difference too. It is possible to force [Fuzzier backend](https://github.com/MituuZ/fuzzier/wiki/Global-Settings#grep-backend "Link to Fuzzier wiki - Grep backend")
+if you have issues with `ripgrep`.
 
 ### Available Actions
 
