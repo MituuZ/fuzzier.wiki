@@ -43,6 +43,10 @@ Full file preview supports full editor syntax highlighting.
 
 Tested with a 30k line file, where the difference was around 40 ms for me, so probably only necessary for large files.
 
+## Grep backend
+
+Choose between Dynamic (defaults to [ripgrep](https://github.com/BurntSushi/ripgrep "Link to ripgrep at GitHub") and Fuzzier backend for grep functionality.
+
 ## Global file path exclusions
 
 Works in addition to [project specific file exclusions](https://github.com/MituuZ/fuzzier/wiki/Project-Settings#file-path-exclusions "Link to Project Settings - File path exclusions"). The exclude sets are combined at runtime.
