@@ -1,6 +1,6 @@
 Welcome to the fuzzier wiki!
 
-Fuzzier is a simple plugin to allow "fuzzy" file search with the UI inspired by [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim "Link to telescope's GitHub repository").
+Fuzzier is a simple plugin to allow "fuzzy" file search and grepping with the UI inspired by [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim "Link to telescope's GitHub repository").
 
 ![image](https://github.com/MituuZ/fuzzier/assets/55958056/bb487b82-4e87-4c04-a12e-f056a1f1b964 "The popup UI consist of three parts. A file list on the top left, search field on the bottom left and the preview pane on the right")
 [Theme - Rose Pine (Moon)](https://plugins.jetbrains.com/plugin/18141-ros-pine "Link to JetBrains marketplace Rose Pine")
@@ -13,6 +13,14 @@ The sorting is handled by scoring each file path based on the [match options](ht
 Supports spaces in the search string, splitting the string and searching for both parts separately. 
 e.g. parts do not need to be in the correct order, as long as both succeed on their own. 
 This is useful for example when searching for a file with a non-unique name.
+
+### Grep
+
+Grep functionality is mainly built on [ripgrep](https://github.com/BurntSushi/ripgrep "Link to ripgrep at GitHub"),
+but there is a fallback implementation that uses the IDE to provide a similar experience. 
+
+Main functional difference at the moment is regex support which ripgrep does support, but Fuzzier doesn't.
+There is likely some speed difference too.
 
 ### Available Actions
 
