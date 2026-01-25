@@ -68,7 +68,6 @@ If you're interested, I've explained how I use [IdeaVim here](https://mituuz.com
 # Some tips
 
 - You can use CTRL+D and CTRL+U to scroll the preview.
-- When using ripgrep for FuzzyGrep, you can filter by file extension using the secondary search field.
 
 ## Feel over looks
 
