@@ -5,7 +5,7 @@ Is part of [[Global Settings]].
 You can test the match options with live updating with the test bench (does not update in place). 
 It shows each individual score for each file and you can tweak it as you like.
 
-<img width="1295" height="822" alt="Test bench showing the preview" src="https://github.com/user-attachments/assets/14f2c838-edcf-4fa9-9b65-bfb5171a7433" />
+<img width="1001" height="448" alt="Test bench showing the preview" src="https://github.com/user-attachments/assets/c2894588-8175-46cb-856e-da332f5abf28" />
 
 ## ToleranceRecency boost starts at a default maximum of 10 extra points for the most recently used file. It decreases in steps by 1 point every 2 positions in the recent-files history, reaching 0 points at index 20. Any files older than that receive no recency boost. The recency weight can be adjusted to increase or decrease the maximum contribution; for example, a recency weight of 20 would mean the most recent file gets 20 extra points.
 Used to make the file search a bit more flexible. Tells how many wrong characters can be present before deciding that a file path cannot match the search string.
