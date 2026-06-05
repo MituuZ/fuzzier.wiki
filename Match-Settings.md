@@ -46,13 +46,19 @@ Search string is checked against each filename and the longest streak is used to
 
 This is used to set the multiplier for the filename streak. Thus enabling pushing only filename matches upper in the list.
 
-## Frequency boost
+## Recently used files
 
-Frequency boost scales up in steps to a default max of 50 accesses in history, which equals 10 extra points. Any accesses beyond that are capped at the same maximum. 
+Introduced in version 2.4.0, Fuzzier stores files that are opened using the file search to a persistent settings file (`.idea/FuzzierSettings.xml`).
 
-The frequency weight can be adjusted to increase or decrease that maximum value value, e.g. boost of 20 would mean that 50 accesses equals to 20 extra points.
+This works as an LRU cache with a maximum of 100 entries. The list is ordered and contains the file path and access count that are used by the scoring algorithm.
 
-## Recency boost
+### Frequency boost
+
+Frequency weight scales up in steps to a default max of 50 accesses in history, which equals 10 extra points. Any accesses beyond that are capped at the same maximum.
+
+The frequency weight can be adjusted to increase or decrease that maximum value, e.g. boost of 20 would mean that 50 accesses equals 20 extra points.
+
+### Recency boost
 
 Recency boost starts at a default maximum of 10 extra points for the most recently used file. It decreases in steps by 1 point every 2 positions in the recent-files history, reaching 0 points at index 20. Any files older than that receive no recency boost. 
 
