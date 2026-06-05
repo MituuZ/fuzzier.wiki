@@ -5,9 +5,9 @@ Is part of [[Global Settings]].
 You can test the match options with live updating with the test bench (does not update in place). 
 It shows each individual score for each file and you can tweak it as you like.
 
-![image](https://github.com/MituuZ/fuzzier/assets/55958056/e75d103c-a5dc-41ea-b692-9dcf97bdea77 "Test bench showing the preview")
+<img width="1295" height="822" alt="Test bench showing the preview" src="https://github.com/user-attachments/assets/14f2c838-edcf-4fa9-9b65-bfb5171a7433" />
 
-## Tolerance
+## ToleranceRecency boost starts at a default maximum of 10 extra points for the most recently used file. It decreases in steps by 1 point every 2 positions in the recent-files history, reaching 0 points at index 20. Any files older than that receive no recency boost. The recency weight can be adjusted to increase or decrease the maximum contribution; for example, a recency weight of 20 would mean the most recent file gets 20 extra points.
 Used to make the file search a bit more flexible. Tells how many wrong characters can be present before deciding that a file path cannot match the search string.
 
 ## Match characters multiple times
@@ -32,6 +32,7 @@ This can be used to prioritize filename matches or pointing to the correct packa
 - "ext" matches "/dir/file.ext"
 
 ## Streak modifier
+
 Note! The actual streak might not be the longest possible streak.
 
 When checking that each character from the search string is present and ordered in the file path the longest streak is used to score the entry.
@@ -39,6 +40,19 @@ When checking that each character from the search string is present and ordered 
 This is used to set the multiplier for the longest streak.
 
 ## Filename modifier
+
 Search string is checked against each filename and the longest streak is used to score the entry.
 
 This is used to set the multiplier for the filename streak. Thus enabling pushing only filename matches upper in the list.
+
+## Frequency boost
+
+Frequency boost scales up in steps to a default max of 50 accesses in history, which equals 10 extra points. Any accesses beyond that are capped at the same maximum. 
+
+The frequency weight can be adjusted to increase or decrease that maximum value value, e.g. boost of 20 would mean that 50 accesses equals to 20 extra points.
+
+## Recency boost
+
+Recency boost starts at a default maximum of 10 extra points for the most recently used file. It decreases in steps by 1 point every 2 positions in the recent-files history, reaching 0 points at index 20. Any files older than that receive no recency boost. 
+
+The recency weight can be adjusted to increase or decrease the maximum contribution; for example, a recency weight of 20 would mean the most recent file gets 20 extra points.
