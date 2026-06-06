@@ -3,7 +3,6 @@ Welcome to the fuzzier wiki!
 Fuzzier is a simple plugin to allow "fuzzy" file search and grepping with the UI inspired by [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim "Link to telescope's GitHub repository").
 
 ![image](https://github.com/MituuZ/fuzzier/assets/55958056/bb487b82-4e87-4c04-a12e-f056a1f1b964 "The popup UI consist of three parts. A file list on the top left, search field on the bottom left and the preview pane on the right")
-[Theme - Rose Pine (Moon)](https://plugins.jetbrains.com/plugin/18141-ros-pine "Link to JetBrains marketplace Rose Pine")
 
 If you are interested in plugin development you can check out my write-up about creating Fuzzier in [here](https://mituuz.com/content/fuzzier_development.html "Link to an article about creating the initial version of Fuzzier").
 Or, if you're interested in the 0.20.0 changes (refactoring score calculation and implementing the file limit) you can check out [this one](https://mituuz.com/content/fuzzier-refactor.html "Link to an article about refactoring the score calclulation").
