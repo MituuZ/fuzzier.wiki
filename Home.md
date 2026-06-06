@@ -80,7 +80,7 @@ Another option to improve responsiveness, though less powerful is to disable [fu
 
 ## Handle vim splitting nicely
 
-By setting Fuzzier to [open files in a new tab](https://github.com/MituuZ/fuzzier/wiki/Settings#open-files-in-a-new-tab "Link to settings wiki page") and the editor to have a tab limit of 1 you can emulate a more authentic vim feeling.
+By setting Fuzzier to [open files in a new tab](https://github.com/MituuZ/fuzzier/wiki/Global-Settings#open-files-in-a-new-tab "Link to settings wiki page") and the editor to have a tab limit of 1 you can emulate a more authentic vim feeling.
 Though this requires that your workflow does not use tabs.
 
 ## Mangled characters in grep result list
