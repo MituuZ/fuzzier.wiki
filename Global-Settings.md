@@ -45,7 +45,7 @@ Tested with a 30k line file, where the difference was around 40 ms for me, so pr
 
 ## Grep backend
 
-Choose between Dynamic (defaults to [ripgrep](https://github.com/BurntSushi/ripgrep "Link to ripgrep at GitHub") and Fuzzier backend for grep functionality.
+Choose between Dynamic (defaults to [ripgrep](https://github.com/BurntSushi/ripgrep "Link to ripgrep at GitHub")) and Fuzzier backend for grep functionality.
 
 ## Global file path exclusions
 
