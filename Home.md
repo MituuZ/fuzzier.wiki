@@ -66,7 +66,7 @@ If you're interested, I've explained how I use [IdeaVim here](https://mituuz.com
 
 # Some tips
 
-- You can use CTRL+D and CTRL+U to scroll the preview.
+You can use CTRL+D and CTRL+U to scroll the preview.
 
 ## Feel over looks
 
